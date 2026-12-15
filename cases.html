@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Files | The Unsolved Archives</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TRVPYX15R6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TRVPYX15R6');
+  </script>
+</head>
+<body data-page="cases">
+  <div class="grain"></div>
+  <header class="site-header compact-header">
+    <div class="logo-block">
+      <div class="seal">UA</div>
+      <div>
+        <p class="eyebrow">Restricted Access</p>
+        <h1>The Unsolved Archives</h1>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cases.html" class="active">Cases</a>
+      <a href="theories.html">Theories</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="subhero fade-up">
+      <p class="eyebrow">Master Index</p>
+      <h2>Case Files</h2>
+      <p>Click a file to reveal additional evidence. Each reveal is tracked as a custom Analytics event.</p>
+    </section>
+
+    <section class="stack-layout fade-up">
+      <article class="panel evidence-case" id="holloway">
+        <div class="case-top">
+          <div>
+            <span class="tag">File 01</span>
+            <h3>The Holloway Lantern</h3>
+            <p>An isolated lighthouse remained active three nights after the keeper disappeared from a locked tower.</p>
+          </div>
+          <button class="btn btn-secondary reveal-btn" data-target="evidence-1" data-label="Holloway Lantern">Reveal Evidence</button>
+        </div>
+        <div class="evidence-grid hidden" id="evidence-1">
+          <div class="evidence-item"><h4>Journal Entry</h4><p>"The sea speaks louder each night. It wants something back."</p></div>
+          <div class="evidence-item"><h4>Bell Rope</h4><p>Found wet and frayed despite no storm activity.</p></div>
+          <div class="evidence-item"><h4>Tide Map</h4><p>Marked repeatedly near a sunken reef known as Widow’s Teeth.</p></div>
+        </div>
+      </article>
+
+      <article class="panel evidence-case" id="velvet">
+        <div class="case-top">
+          <div>
+            <span class="tag">File 02</span>
+            <h3>The Velvet Caller</h3>
+            <p>Residents receive calls from a disconnected line inside an abandoned theatre with no active power.</p>
+          </div>
+          <button class="btn btn-secondary reveal-btn" data-target="evidence-2" data-label="Velvet Caller">Reveal Evidence</button>
+        </div>
+        <div class="evidence-grid hidden" id="evidence-2">
+          <div class="evidence-item"><h4>Call Log</h4><p>Calls arrive exactly at 12:03 AM with a duration of 47 seconds.</p></div>
+          <div class="evidence-item"><h4>Playbill</h4><p>A 1995 closing-night cast list with one name circled in red ink.</p></div>
+          <div class="evidence-item"><h4>Seat Chart</h4><p>Every witness points to Row G, Seat 11 as the source of the whispering.</p></div>
+        </div>
+      </article>
+
+      <article class="panel evidence-case" id="birchwood">
+        <div class="case-top">
+          <div>
+            <span class="tag">File 03</span>
+            <h3>The Birchwood Footsteps</h3>
+            <p>Night hikers hear synchronized footsteps circling them, but the forest floor remains undisturbed.</p>
+          </div>
+          <button class="btn btn-secondary reveal-btn" data-target="evidence-3" data-label="Birchwood Footsteps">Reveal Evidence</button>
+        </div>
+        <div class="evidence-grid hidden" id="evidence-3">
+          <div class="evidence-item"><h4>Audio Recorder</h4><p>Captures six rhythmic steps, then abrupt silence.</p></div>
+          <div class="evidence-item"><h4>Trail Map</h4><p>Three disappearances cluster near an old ranger post.</p></div>
+          <div class="evidence-item"><h4>Witness Sketch</h4><p>A shadowed figure drawn with no visible face.</p></div>
+        </div>
+      </article>
+
+      <article class="panel evidence-case" id="meridian">
+        <div class="case-top">
+          <div>
+            <span class="tag">File 04</span>
+            <h3>The Meridian Clock Room</h3>
+            <p>Every clock inside a sealed mansion resets to 4:12 before visitors report seeing the same woman in the hallway.</p>
+          </div>
+          <button class="btn btn-secondary reveal-btn" data-target="evidence-4" data-label="Meridian Clock Room">Reveal Evidence</button>
+        </div>
+        <div class="evidence-grid hidden" id="evidence-4">
+          <div class="evidence-item"><h4>Floor Plan</h4><p>The clock room has no external windows and one bolted door.</p></div>
+          <div class="evidence-item"><h4>Watch Fragments</h4><p>Twelve broken watches found beneath the fireplace grate.</p></div>
+          <div class="evidence-item"><h4>Visitor Statement</h4><p>"She turned the corner, but there was nowhere she could have gone."</p></div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Tip: ask friends to visit multiple case files and reveal evidence so you can capture more event data in Analytics.</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

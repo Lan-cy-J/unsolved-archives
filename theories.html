@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theories | The Unsolved Archives</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TRVPYX15R6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TRVPYX15R6');
+  </script>
+</head>
+<body data-page="theories">
+  <div class="grain"></div>
+  <header class="site-header compact-header">
+    <div class="logo-block">
+      <div class="seal">UA</div>
+      <div>
+        <p class="eyebrow">Restricted Access</p>
+        <h1>The Unsolved Archives</h1>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cases.html">Cases</a>
+      <a href="theories.html" class="active">Theories</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="subhero fade-up">
+      <p class="eyebrow">Community Desk</p>
+      <h2>Submit your theory</h2>
+      <p>This page helps you track form interactions, engagement and conversions in GA4.</p>
+    </section>
+
+    <section class="dual-layout fade-up">
+      <article class="panel theory-form-panel">
+        <h3>Case Theory Form</h3>
+        <form id="theory-form" class="theory-form">
+          <label>Name
+            <input type="text" id="visitor-name" placeholder="Your name" required>
+          </label>
+          <label>Email
+            <input type="email" id="visitor-email" placeholder="yourname@example.com" required>
+          </label>
+          <label>Select a case
+            <select id="case-select" required>
+              <option value="">Choose one</option>
+              <option>The Holloway Lantern</option>
+              <option>The Velvet Caller</option>
+              <option>The Birchwood Footsteps</option>
+              <option>The Meridian Clock Room</option>
+            </select>
+          </label>
+          <label>Your theory
+            <textarea id="visitor-theory" rows="6" placeholder="What do you think happened?" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Submit Theory</button>
+        </form>
+        <p id="theory-message" class="form-message"></p>
+      </article>
+
+      <article class="panel note-panel">
+        <h3>Most Discussed Clues</h3>
+        <ul class="note-list">
+          <li>The keeper’s journal mentions “the sea speaks louder.”</li>
+          <li>Every theatre call lasts exactly 47 seconds.</li>
+          <li>Forest footsteps always circle in six beats.</li>
+          <li>Every clock stops at 4:12 in the Meridian house.</li>
+        </ul>
+        <div class="quote-box">
+          <p>“The truth usually hides in repeated patterns.”</p>
+          <span>— Archive Director</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Form submissions are stored only in the browser for demo purposes, but the interaction is still trackable in Google Analytics.</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

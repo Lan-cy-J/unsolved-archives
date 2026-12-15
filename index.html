@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Unsolved Archives</title>
+  <meta name="description" content="Explore eerie cold cases, hidden evidence and visitor theories in The Unsolved Archives." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TRVPYX15R6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TRVPYX15R6');
+  </script>
+</head>
+<body data-page="home">
+  <div class="grain"></div>
+  <header class="site-header">
+    <div class="logo-block">
+      <div class="seal">UA</div>
+      <div>
+        <p class="eyebrow">Restricted Access</p>
+        <h1>The Unsolved Archives</h1>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="cases.html">Cases</a>
+      <a href="theories.html">Theories</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero panel fade-up">
+      <div class="hero-copy">
+        <p class="eyebrow">Digital Caseboard • Since 2026</p>
+        <h2>Every file hides a story.<br>Every visitor leaves a clue.</h2>
+        <p class="lead">Dive into mysterious cold cases, inspect hidden evidence and submit your own theories. This site is designed for a Google Analytics experiment, so every interaction helps track user behaviour.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary track-click" href="cases.html" data-event="hero_cta" data-label="Open Case Files">Open Case Files</a>
+          <button class="btn btn-secondary track-click" id="surprise-btn" data-event="hero_surprise" data-label="Reveal Random Lead">Reveal Random Lead</button>
+        </div>
+        <div id="lead-box" class="lead-box hidden"></div>
+      </div>
+      <div class="hero-board">
+        <div class="polaroid tilt-left">
+          <span class="tag">Case 01</span>
+          <h3>The Holloway Lantern</h3>
+          <p>A lighthouse kept glowing after its keeper vanished.</p>
+        </div>
+        <div class="thread"></div>
+        <div class="polaroid tilt-right">
+          <span class="tag">Case 02</span>
+          <h3>The Velvet Caller</h3>
+          <p>A series of midnight calls from an abandoned theatre.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-grid fade-up">
+      <article class="panel stat-card">
+        <span class="stat-number">4</span>
+        <p>Featured cold cases</p>
+      </article>
+      <article class="panel stat-card">
+        <span class="stat-number">12</span>
+        <p>Pieces of evidence to uncover</p>
+      </article>
+      <article class="panel stat-card">
+        <span class="stat-number">∞</span>
+        <p>Possible theories</p>
+      </article>
+    </section>
+
+    <section class="featured-section fade-up">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Featured Files</p>
+          <h2>Start with these investigations</h2>
+        </div>
+        <a href="cases.html" class="text-link track-click" data-event="featured_nav" data-label="View all cases">View all cases →</a>
+      </div>
+      <div class="card-grid">
+        <article class="panel case-card">
+          <span class="tag">Coastal Mystery</span>
+          <h3>The Holloway Lantern</h3>
+          <p>The night watchman disappeared, but the beacon still flickers at 2:17 AM.</p>
+          <div class="card-footer">
+            <span>Evidence: journal, bell, tide map</span>
+            <a href="cases.html#holloway" class="track-click" data-event="open_case" data-label="Holloway Lantern">Investigate</a>
+          </div>
+        </article>
+        <article class="panel case-card">
+          <span class="tag">Urban Legend</span>
+          <h3>The Velvet Caller</h3>
+          <p>A soft voice recites cast lists from a theatre closed for 31 years.</p>
+          <div class="card-footer">
+            <span>Evidence: call log, playbill, seat chart</span>
+            <a href="cases.html#velvet" class="track-click" data-event="open_case" data-label="Velvet Caller">Investigate</a>
+          </div>
+        </article>
+        <article class="panel case-card">
+          <span class="tag">Forest File</span>
+          <h3>The Birchwood Footsteps</h3>
+          <p>Visitors hear marching boots in the woods, but no footprints remain by dawn.</p>
+          <div class="card-footer">
+            <span>Evidence: recorder, map, witness notes</span>
+            <a href="cases.html#birchwood" class="track-click" data-event="open_case" data-label="Birchwood Footsteps">Investigate</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel newsletter fade-up">
+      <div>
+        <p class="eyebrow">Field Notes</p>
+        <h2>Join the archive updates</h2>
+        <p>Leave your email to simulate lead capture tracking for the experiment.</p>
+      </div>
+      <form id="newsletter-form" class="inline-form">
+        <input type="email" id="newsletter-email" placeholder="yourname@example.com" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p id="newsletter-message" class="form-message"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Created as a demo website for SMWA Experiment 5 — Google Analytics setup and visitor behaviour tracking.</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
